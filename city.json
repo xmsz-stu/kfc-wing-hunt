@@ -1,0 +1,624 @@
+{
+    "code": 0,
+    "findByRangeRadius_misc": 10000,
+    "data": {
+        "stores": [
+            {
+                "storecode": "XM1102",
+                "storename": "鼎丰高林中路KFC",
+                "lat": "24.507026",
+                "lng": "118.184329"
+            },
+            {
+                "storecode": "XMN082",
+                "storename": "湖里万达餐厅",
+                "lat": "24.505391",
+                "lng": "118.176529"
+            },
+            {
+                "storecode": "XM1103",
+                "storename": "塔埔路KFC",
+                "lat": "24.493952",
+                "lng": "118.192554"
+            },
+            {
+                "storecode": "GAC001",
+                "storename": "湖边公寓商业楼车速取餐厅",
+                "lat": "24.492354",
+                "lng": "118.174779"
+            },
+            {
+                "storecode": "XM1041",
+                "storename": "观日路餐厅",
+                "lat": "24.48609",
+                "lng": "118.187206"
+            },
+            {
+                "storecode": "XM1041_T1",
+                "storename": "地铁何厝站2号口早餐车",
+                "lat": "24.48609",
+                "lng": "118.187206"
+            },
+            {
+                "storecode": "XMN195",
+                "storename": "湖里大厦餐厅",
+                "lat": "24.527706",
+                "lng": "118.186336"
+            },
+            {
+                "storecode": "XMN140",
+                "storename": "五缘湾天虹餐厅",
+                "lat": "24.509857",
+                "lng": "118.16073"
+            },
+            {
+                "storecode": "XMN120",
+                "storename": "日圆二里湾悦城餐厅",
+                "lat": "24.516129",
+                "lng": "118.162308"
+            },
+            {
+                "storecode": "XMN135",
+                "storename": "金山路餐厅",
+                "lat": "24.486556",
+                "lng": "118.173268"
+            },
+            {
+                "storecode": "XMN181",
+                "storename": "砂之船奥莱餐厅",
+                "lat": "24.528221",
+                "lng": "118.191509"
+            },
+            {
+                "storecode": "XMN107",
+                "storename": "厦门金湖路餐厅",
+                "lat": "24.512214",
+                "lng": "118.160324"
+            },
+            {
+                "storecode": "XMN158",
+                "storename": "岭兜西路餐厅",
+                "lat": "24.484128",
+                "lng": "118.177253"
+            },
+            {
+                "storecode": "XM1088",
+                "storename": "花莲路餐厅",
+                "lat": "24.485086",
+                "lng": "118.195499"
+            },
+            {
+                "storecode": "XM1114",
+                "storename": "会展北天虹KFC",
+                "lat": "24.476778",
+                "lng": "118.192236"
+            },
+            {
+                "storecode": "XM1105",
+                "storename": "坂尚社区发展中心",
+                "lat": "24.52197",
+                "lng": "118.155177"
+            },
+            {
+                "storecode": "XMN134",
+                "storename": "钟宅路海天红星餐厅",
+                "lat": "24.531849",
+                "lng": "118.16439"
+            },
+            {
+                "storecode": "XM1001",
+                "storename": "枋湖南路餐厅",
+                "lat": "24.51238",
+                "lng": "118.150358"
+            },
+            {
+                "storecode": "XMN138",
+                "storename": "环岛东路餐厅",
+                "lat": "24.47484",
+                "lng": "118.191688"
+            },
+            {
+                "storecode": "XMN113",
+                "storename": "吕岭路餐厅",
+                "lat": "24.485358",
+                "lng": "118.157388"
+            },
+            {
+                "storecode": "XM1040",
+                "storename": "凌云玉石总部大厦餐厅",
+                "lat": "24.529739",
+                "lng": "118.15545"
+            },
+            {
+                "storecode": "DQS001",
+                "storename": "莲前东路餐厅",
+                "lat": "24.471415",
+                "lng": "118.172923"
+            },
+            {
+                "storecode": "XM1121",
+                "storename": "加州商业广场KFC",
+                "lat": "24.477247",
+                "lng": "118.158281"
+            },
+            {
+                "storecode": "XMN852",
+                "storename": "闽南印象车速取餐厅",
+                "lat": "24.499646",
+                "lng": "118.143725"
+            },
+            {
+                "storecode": "XM1011",
+                "storename": "后埔发展中心餐厅",
+                "lat": "24.497063",
+                "lng": "118.144183"
+            },
+            {
+                "storecode": "XM1030",
+                "storename": "瑞景餐厅",
+                "lat": "24.475247",
+                "lng": "118.159624"
+            },
+            {
+                "storecode": "XM1016",
+                "storename": "火炬新科广场餐厅",
+                "lat": "24.526082",
+                "lng": "118.144511"
+            },
+            {
+                "storecode": "XMN152",
+                "storename": "龙山南路餐厅",
+                "lat": "24.483238",
+                "lng": "118.139556"
+            },
+            {
+                "storecode": "XMN125",
+                "storename": "T4机场到达层餐厅",
+                "lat": "24.544191",
+                "lng": "118.147777"
+            },
+            {
+                "storecode": "XMN990",
+                "storename": "T4机场安检内餐厅（离厦出发）",
+                "lat": "24.544606",
+                "lng": "118.148271"
+            },
+            {
+                "storecode": "XMN016",
+                "storename": "城市广场餐厅",
+                "lat": "24.501877",
+                "lng": "118.127161"
+            },
+            {
+                "storecode": "XM1089",
+                "storename": "南洋学院餐厅",
+                "lat": "24.599434",
+                "lng": "118.250157"
+            },
+            {
+                "storecode": "XM1089_T1",
+                "storename": "南洋学生街早餐外卖点",
+                "lat": "24.601892",
+                "lng": "118.252469"
+            },
+            {
+                "storecode": "XM1112",
+                "storename": "翔安东路KFC",
+                "lat": "24.582021",
+                "lng": "118.268043"
+            },
+            {
+                "storecode": "XM1107",
+                "storename": "闽篮新天地KFC",
+                "lat": "24.57508",
+                "lng": "118.230598"
+            },
+            {
+                "storecode": "XMN083",
+                "storename": "汇景新城餐厅",
+                "lat": "24.619381",
+                "lng": "118.24535"
+            },
+            {
+                "storecode": "XM1029",
+                "storename": "首创奥特莱斯餐厅",
+                "lat": "24.545663",
+                "lng": "118.237948"
+            },
+            {
+                "storecode": "EAJ004",
+                "storename": "厦大翔安校区思源餐厅",
+                "lat": "24.611916",
+                "lng": "118.308409"
+            },
+            {
+                "storecode": "EAJ001",
+                "storename": "厦大翔安校区一期餐厅餐厅",
+                "lat": "24.610599",
+                "lng": "118.316916"
+            },
+            {
+                "storecode": "XM1009",
+                "storename": "五权路餐厅",
+                "lat": "24.657757",
+                "lng": "118.259127"
+            },
+            {
+                "storecode": "XMN059",
+                "storename": "翔安马巷餐厅",
+                "lat": "24.663583",
+                "lng": "118.252878"
+            },
+            {
+                "storecode": "XM1005",
+                "storename": "邻里中心餐厅",
+                "lat": "24.664254",
+                "lng": "118.20294"
+            },
+            {
+                "storecode": "XM1042",
+                "storename": "软件园三期C区餐厅",
+                "lat": "24.621243",
+                "lng": "118.036586"
+            },
+            {
+                "storecode": "XM1042_D1",
+                "storename": "车速取窗口",
+                "lat": "24.621243",
+                "lng": "118.036586"
+            },
+            {
+                "storecode": "XM1042_T1",
+                "storename": "外带速取窗",
+                "lat": "24.621243",
+                "lng": "118.036586"
+            },
+            {
+                "storecode": "XM1051",
+                "storename": "软件园B区餐厅",
+                "lat": "24.614911",
+                "lng": "118.04459"
+            },
+            {
+                "storecode": "XM1051_D1",
+                "storename": "车速取窗口",
+                "lat": "24.614904",
+                "lng": "118.044697"
+            },
+            {
+                "storecode": "XM1096",
+                "storename": "中交和美广场KFC",
+                "lat": "24.605964",
+                "lng": "118.051704"
+            },
+            {
+                "storecode": "XM1015",
+                "storename": "诚毅大街餐厅",
+                "lat": "24.604696",
+                "lng": "118.053746"
+            },
+            {
+                "storecode": "XM1062",
+                "storename": "厦门工学院餐厅",
+                "lat": "24.617318",
+                "lng": "118.070138"
+            },
+            {
+                "storecode": "XMN163",
+                "storename": "尚柏奥特莱斯餐厅",
+                "lat": "24.622153",
+                "lng": "118.073255"
+            },
+            {
+                "storecode": "DAF003",
+                "storename": "厦门北站北广场肯德基(21号检票口楼上）",
+                "lat": "24.636579",
+                "lng": "118.073182"
+            },
+            {
+                "storecode": "DAF001",
+                "storename": "厦门北站南广场肯德基(3、4号检票口旁）",
+                "lat": "24.636101",
+                "lng": "118.074013"
+            },
+            {
+                "storecode": "DAF982",
+                "storename": "新建高铁站出发厅外卖点",
+                "lat": "24.640993",
+                "lng": "118.071485"
+            },
+            {
+                "storecode": "XM1008",
+                "storename": "康成一里餐厅",
+                "lat": "24.59137",
+                "lng": "118.024387"
+            },
+            {
+                "storecode": "XM1008_D1",
+                "storename": "车速取窗口",
+                "lat": "24.59137",
+                "lng": "118.024387"
+            },
+            {
+                "storecode": "XMN191",
+                "storename": "杏林湾路餐厅",
+                "lat": "24.592676",
+                "lng": "118.06494"
+            },
+            {
+                "storecode": "XMN191_D1",
+                "storename": "车速取窗口",
+                "lat": "24.592676",
+                "lng": "118.06494"
+            },
+            {
+                "storecode": "XMN161",
+                "storename": "厦门IOI店餐厅",
+                "lat": "24.600655",
+                "lng": "118.075096"
+            },
+            {
+                "storecode": "XMN187",
+                "storename": "集美世茂广场餐厅",
+                "lat": "24.602223",
+                "lng": "118.077586"
+            },
+            {
+                "storecode": "XMN187_D1",
+                "storename": "车速取窗口",
+                "lat": "24.602223",
+                "lng": "118.077586"
+            },
+            {
+                "storecode": "XMN173",
+                "storename": "龙荷二里餐厅",
+                "lat": "24.604893",
+                "lng": "118.079519"
+            },
+            {
+                "storecode": "XMN173_D1",
+                "storename": "车速取窗口",
+                "lat": "24.604795",
+                "lng": "118.079423"
+            },
+            {
+                "storecode": "XM1010",
+                "storename": "灌口万达餐厅",
+                "lat": "24.611408",
+                "lng": "117.998324"
+            },
+            {
+                "storecode": "XM1010_D1",
+                "storename": "车速取窗口",
+                "lat": "24.611457",
+                "lng": "117.998674"
+            },
+            {
+                "storecode": "XM1083",
+                "storename": "杏林万达餐厅",
+                "lat": "24.589874",
+                "lng": "118.014658"
+            },
+            {
+                "storecode": "XMN145",
+                "storename": "天马路大学城餐厅",
+                "lat": "24.632063",
+                "lng": "118.086281"
+            },
+            {
+                "storecode": "JJM008",
+                "storename": "鹭原",
+                "lat": "24.5808",
+                "lng": "118.056522"
+            },
+            {
+                "storecode": "JJM008_D1",
+                "storename": "车速取窗口",
+                "lat": "24.580841",
+                "lng": "118.056583"
+            },
+            {
+                "storecode": "XM1049",
+                "storename": "滨水路餐厅",
+                "lat": "24.591358",
+                "lng": "118.090395"
+            },
+            {
+                "storecode": "XM1043",
+                "storename": "灌口南路餐厅",
+                "lat": "24.599793",
+                "lng": "117.983788"
+            },
+            {
+                "storecode": "XM1043_D1",
+                "storename": "车速取窗口",
+                "lat": "24.599793",
+                "lng": "117.983788"
+            },
+            {
+                "storecode": "XM1048",
+                "storename": "园博苑宝龙天地餐厅",
+                "lat": "24.570012",
+                "lng": "118.067155"
+            },
+            {
+                "storecode": "XM1048_D1",
+                "storename": "车速取窗口",
+                "lat": "24.569152",
+                "lng": "118.067451"
+            },
+            {
+                "storecode": "JJM001",
+                "storename": "杏林餐厅",
+                "lat": "24.564761",
+                "lng": "118.041149"
+            },
+            {
+                "storecode": "JJM001_D1",
+                "storename": "车速取窗口",
+                "lat": "24.564399",
+                "lng": "118.041386"
+            },
+            {
+                "storecode": "XMN053",
+                "storename": "集美杏东餐厅",
+                "lat": "24.564372",
+                "lng": "118.046129"
+            },
+            {
+                "storecode": "XMN053_D1",
+                "storename": "车速取窗口",
+                "lat": "24.564208",
+                "lng": "118.046131"
+            },
+            {
+                "storecode": "XM1053",
+                "storename": "杏林万科里餐厅",
+                "lat": "24.562346",
+                "lng": "118.062187"
+            },
+            {
+                "storecode": "XM1053_D1",
+                "storename": "车速取窗口",
+                "lat": "24.562346",
+                "lng": "118.062187"
+            },
+            {
+                "storecode": "XM1106",
+                "storename": "银泰百货KFC",
+                "lat": "24.589915",
+                "lng": "118.106424"
+            },
+            {
+                "storecode": "JJM007",
+                "storename": "马銮湾财富广场餐厅",
+                "lat": "24.555361",
+                "lng": "118.032084"
+            },
+            {
+                "storecode": "JJM007_D1",
+                "storename": "车速取窗口",
+                "lat": "24.555087",
+                "lng": "118.032217"
+            },
+            {
+                "storecode": "XMN184",
+                "storename": "银江路KFC餐厅",
+                "lat": "24.573974",
+                "lng": "118.093789"
+            },
+            {
+                "storecode": "XMN080",
+                "storename": "乐海餐厅",
+                "lat": "24.58623",
+                "lng": "118.109191"
+            },
+            {
+                "storecode": "XMN050",
+                "storename": "集美石鼓餐厅",
+                "lat": "24.573308",
+                "lng": "118.099221"
+            },
+            {
+                "storecode": "XMN050_D1",
+                "storename": "车速取窗口",
+                "lat": "24.573308",
+                "lng": "118.099221"
+            },
+            {
+                "storecode": "XM1099",
+                "storename": "禹洲大学城店KFC",
+                "lat": "24.621819",
+                "lng": "118.129329"
+            },
+            {
+                "storecode": "XM1099_D1",
+                "storename": "车速取窗口",
+                "lat": "24.621819",
+                "lng": "118.129329"
+            }
+        ],
+        "labels": [
+            {
+                "icon": "https://pcp-pic.hwwt8.com/SPH/fb6967f8-0337-4725-bbed-6176d371a015.png",
+                "labelCode": "5",
+                "labelName": "宠物餐厅",
+                "labelTypeCode": "3",
+                "labelTypeName": "店-概念",
+                "seqNo": "50",
+                "typeSeqNo": "3"
+            },
+            {
+                "icon": "https://pcp-pic.hwwt8.com/SPH/e165bd57-bc5b-423b-9080-be5cd282f273.png",
+                "labelCode": "11",
+                "labelName": "24小时",
+                "labelTypeCode": "4",
+                "labelTypeName": "营业",
+                "seqNo": "110",
+                "typeSeqNo": "4"
+            },
+            {
+                "icon": "https://pcp-pic.hwwt8.com/SPH/98c44563-201a-41e6-a556-c243b1bd2004.png",
+                "labelCode": "12",
+                "labelName": "车速取",
+                "labelTypeCode": "4",
+                "labelTypeName": "营业",
+                "seqNo": "120",
+                "typeSeqNo": "4"
+            },
+            {
+                "icon": "https://pcp-pic.hwwt8.com/SPH/9bda2fb9-5522-4085-b0b5-1be81117cc99.png",
+                "labelCode": "13",
+                "labelName": "早餐",
+                "labelTypeCode": "4",
+                "labelTypeName": "营业",
+                "seqNo": "130",
+                "typeSeqNo": "4"
+            },
+            {
+                "icon": "https://pcp-pic.hwwt8.com/SPH/addb613a-4398-4eae-987d-46b7db630add.png",
+                "labelCode": "15",
+                "labelName": "儿童乐园",
+                "labelTypeCode": "6",
+                "labelTypeName": "设施",
+                "seqNo": "150",
+                "typeSeqNo": "6"
+            },
+            {
+                "icon": "https://pcp-pic.hwwt8.com/SPH/978dce57-14df-4617-9c29-3c41d09274ff.png",
+                "labelCode": "17",
+                "labelName": "K-Music",
+                "labelTypeCode": "6",
+                "labelTypeName": "设施",
+                "seqNo": "170",
+                "typeSeqNo": "6"
+            },
+            {
+                "icon": "https://pcp-pic.hwwt8.com/SPH/44d96b6b-11aa-42d6-bb9a-6821f4f0676a.png",
+                "labelCode": "18",
+                "labelName": "洗手间",
+                "labelTypeCode": "6",
+                "labelTypeName": "设施",
+                "seqNo": "180",
+                "typeSeqNo": "6"
+            },
+            {
+                "icon": "https://pcp-pic.hwwt8.com/SPH/d805d100-70c8-4de4-a5e8-00437bf3d283.png",
+                "labelCode": "19",
+                "labelName": "购物中心",
+                "labelTypeCode": "7",
+                "labelTypeName": "位置(只适用筛选页)",
+                "seqNo": "190",
+                "typeSeqNo": "7"
+            }
+        ]
+    },
+    "traceId": "hAML16Q1kNsFvk1l",
+    "syncTime": 1773304948225,
+    "env": "ks",
+    "encodeList": [
+        "data.stores.address",
+        "data.stores.subStores.address",
+        "data.stores.subStores.phone"
+    ]
+}
